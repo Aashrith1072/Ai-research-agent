@@ -1,6 +1,6 @@
-# 🤖 AI Research Assistant Agent
+# AI Research Assistant Agent
 
-## 🚀 What Does This Project Solve & What Is It Used For Exactly?
+## What Does This Project Solve & What Is It Used For Exactly?
 
 This project is an **AI Research Assistant**.
 
